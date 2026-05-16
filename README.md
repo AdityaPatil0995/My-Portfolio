@@ -11,4 +11,5 @@ You can view the live, interactive website here:
 * **Project Showcase**: A dedicated section displaying my latest development work (including links to source code).
 * **Skills Inventory**: A clean visual breakdown of my technical strengths and tools.
 * **Contact Information**: Integrated links to my professional networks like LinkedIn, GitHub, and email.
+
 Created and maintained by [Aditya Patil](https://github.com).
